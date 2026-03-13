@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>OAuth Client – Home</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>OAuth2 Client</h1>
+            <p class="subtitle">Spring Boot SSO test app</p>
+        </header>
+        <main>
+            <p>Use the button below to sign in with your configured Identity Provider (SSO).</p>
+            <a href="/oauth2/authorization/oidc" class="btn btn-primary">Login with SSO</a>
+        </main>
+        <footer>
+            <p>Port 9001 · Configure <code>application.yml</code> or env vars for your IDP</p>
+        </footer>
+    </div>
+</body>
+</html>

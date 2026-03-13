@@ -1,0 +1,11 @@
+# Use when your IDP supports standard OIDC discovery (e.g. Keycloak, Auth0).
+# Activate with: spring.profiles.active=oidc
+# Then set OAUTH_ISSUER_URI instead of the three manual endpoints.
+
+spring:
+  security:
+    oauth2:
+      client:
+        provider:
+          oidc:
+            issuer-uri: ${OAUTH_ISSUER_URI:https://your-idp.example.com/realms/your-realm}

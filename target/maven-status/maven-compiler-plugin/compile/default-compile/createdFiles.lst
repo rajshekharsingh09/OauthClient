@@ -1,0 +1,2 @@
+com/example/oauthclient/config/OidcJwtDecoderConfig.class
+com/example/oauthclient/config/OidcJwtDecoderConfig$SslRelaxedIdTokenDecoderFactory.class
